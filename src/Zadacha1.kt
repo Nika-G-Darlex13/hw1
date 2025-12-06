@@ -6,7 +6,7 @@ fun main() {
     val library = Library()
     println(library.originalBooksList)
 
-    val exampleBook = Book (title = "Преступление и наказание", price = 200, author = "Федор Достоевский" )
+    val exampleBook = Book (title = "йПреступление и наказание", price = 200, author = "Федор Достоевский" )
     library.addBook(exampleBook)
 
     val findTitle = "Преступление и наказание"
